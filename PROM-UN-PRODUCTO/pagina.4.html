@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Barra Lateral Estilizada</title>
+    <link rel="stylesheet" href="diseño.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f0fff0;
+        }
+
+        .barra-lateral {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 200px;
+            height: 100%;
+            background-color: #2e8b57;
+            display: flex;
+            flex-direction: column;
+            padding-top: 20px;
+        }
+
+        .boton {
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+            margin: 5px 10px;
+            background-color: #3cb371;
+            border-radius: 5px;
+            text-align: center;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        .boton:hover {
+            background-color: #66cdaa;
+            transform: scale(1.1);
+        }
+
+        .contenido {
+            margin-left: 220px;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="barra-lateral">
+        <a href="#" class="boton">Sombreros Vaqueros</a>
+        <a href="#" class="boton">Botas Vaqueras</a>
+        <a href="#" class="boton">Accesorios Vaqueros</a>
+        <a href="#" class="boton">Articulos Para caballos</a>
+    </div>
+
+    <div class="contenido">
+        <h1>Articulos para caballos</h1>
+        <img src="caballo.1.jpg" width="350" height="350">
+        <h1>motura para caballo</h1>
+        <h1>$40000</h1>
+        <img src="caballo.2.jpg" width="350" height="350">
+        <h1>motura para caballo</h1>
+        <h1>$35000</h1>
+        <img src="caballo.3.jpg" width="350" height="350">
+        <h1>montura para cabaloo</h1>
+        <h1>$30000</h1>
+        <img src="caballo.4.jpg" width="350" height="350">
+        <h1>freno para caballo</h1>
+        <h1>$8000</h1>
+        <img src="caballo.jpg" width="350" height="350">
+        <h1>montura para caballo</h1>
+        <h1>$25000</h1>
+
+
+    </div>
+
+</body>
+
+</html>
